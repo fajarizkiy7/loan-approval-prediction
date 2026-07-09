@@ -1,0 +1,225 @@
+/* Reset dan font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e6f4ea;
+    font-family: 'Segoe UI', sans-serif;
+    color: #1b1b1b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Wrapper tengah */
+.form-wrapper {
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(34, 139, 34, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2e7d32;
+}
+
+h3 {
+    margin: 25px 0 10px;
+    font-size: 18px;
+    color: #388e3c;
+    border-bottom: 1px solid #c8e6c9;
+    padding-bottom: 5px;
+}
+
+/* Form Group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #2e2e2e;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border: 1px solid #a5d6a7;
+    border-radius: 6px;
+    background-color: #f1f8e9;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #66bb6a;
+    outline: none;
+}
+
+/* Checkbox */
+.form-group.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group.checkbox label {
+    font-size: 14px;
+}
+
+.form-group.checkbox a {
+    color: #2e7d32;
+    text-decoration: underline;
+}
+
+/* Tombol Submit */
+.submit-btn {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #388e3c;
+}
+
+/* Prediction Page Styles */
+.prediction-wrapper {
+    background-color: #e6f4ea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.prediction-box {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(34, 139, 34, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+.prediction-box .title {
+    font-size: 24px;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+.prediction-box .description {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.result-box {
+    background-color: #f1f8e9;
+    padding: 20px;
+    border: 2px dashed #81c784;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.prediction-box .prediction {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-back {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-size: 15px;
+}
+
+.btn-back:hover {
+    background-color: #388e3c;
+}
+
+/* Error Page Styles */
+.error-wrapper {
+    background-color: #e6f4ea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.error-box {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.05);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+.error-box .title {
+    font-size: 24px;
+    color: #d32f2f;
+    margin-bottom: 20px;
+}
+
+.error-box .description {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-back {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-size: 15px;
+}
+
+.btn-back:hover {
+    background-color: #388e3c;
+}
+
+.footer {
+    text-align: center;
+}

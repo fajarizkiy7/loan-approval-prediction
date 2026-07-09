@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Prediksi Peminjaman Uang</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="icon" type="image/x-icon" href="../static/images/icons.png">
+</head>
+<body>
+    <div class="form-wrapper">
+        <form action="/prediction" method="POST" class="loan-form">
+            <h2>Prediksi Peminjaman Uang</h2>
+
+            <h3>Identitas Peminjam</h3>
+            <div class="form-group">
+                <label for="name">Nama</label>
+                <input type="text" name="name" id="name" placeholder="Masukkan Nama" required>
+            </div>
+            <div class="form-group">
+                <label for="birthdate">Tanggal Lahir</label>
+                <input type="date" name="birthdate" id="birthdate" required>
+            </div>
+            <div class="form-group">
+                <label for="gender">Jenis Kelamin</label>
+                <select name="gender" id="gender" required>
+                    <option value="" disabled selected>- Pilih Jenis Kelamin -</option>
+                    <option value="1">Pria</option>
+                    <option value="0">Wanita</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="education">Status Pendidikan</label>
+                <select name="education" id="education" required>
+                    <option value="" disabled selected>- Status Pendidikan -</option>
+                    <option value="0">Belum Lulus</option>
+                    <option value="1">Lulus</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="self_employed">Status Pekerjaan</label>
+                <select name="self_employed" id="self_employed" required>
+                    <option value="" disabled selected>- Status Pekerjaan -</option>
+                    <option value="1">Bekerja</option>
+                    <option value="0">Belum Bekerja</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="marital_status">Status Pernikahan</label>
+                <select name="marital_status" id="marital_status" required>
+                    <option value="" disabled selected>- Status Pernikahan -</option>
+                    <option value="0">Belum Menikah</option>
+                    <option value="1">Menikah</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="dependents">Beban Tanggungan</label>
+                <select name="dependents" id="dependents" required>
+                    <option value="" disabled selected>- Jumlah Beban Tanggungan -</option>
+                    <option value="0">0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3+">>2</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="property_area">Tempat Tinggal</label>
+                <select name="property_area" id="property_area" required>
+                    <option value="" disabled selected>- Pilih Tempat Tinggal -</option>
+                    <option value="Urban">Perkotaan</option>
+                    <option value="Semiurban">Pinggir Kota</option>
+                    <option value="Rural">Pedesaan</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="applicant_income">Penghasilan Bulanan (Rp/bulan)</label>
+                <input type="number" name="applicant_income" min="0" required>
+            </div>
+            <div class="form-group">
+                <label for="coapplicant_income">Penghasilan Sampingan (Rp/bulan)</label>
+                <input type="number" name="coapplicant_income" min="0" required>
+            </div>
+
+            <h3>Jumlah Pinjaman dan Kredit</h3>
+            <div class="form-group">
+                <label for="loan_amount">Jumlah Pinjaman (Rp)</label>
+                <input type="number" name="loan_amount" min="0" required>
+            </div>
+            <div class="form-group">
+                <label for="loan_term">Lama Pinjaman (hari)</label>
+                <input type="number" name="loan_term" min="0" required>
+            </div>
+            <div class="form-group">
+                <label for="credit_history">Status Kredit</label>
+                <select name="credit_history" id="credit_history" required>
+                    <option value="" disabled selected>- Pilih Status Kredit -</option>
+                    <option value="1">Belum Dibayar</option>
+                    <option value="0">Sudah Dibayar</option>
+                </select>
+            </div>
+
+            <div class="form-group checkbox">
+                <input type="checkbox" name="agree-term" id="agree-term">
+                <label for="agree-term">Saya setuju dengan <a href="#">Syarat dan Ketentuan</a></label>
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="submit-btn">Cek Status</button>
+            </div>
+
+            <div class="footer">
+                <p>&copy; Copyright 2026</p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

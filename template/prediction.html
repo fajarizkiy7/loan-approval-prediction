@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Prediction Result</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../static/css/style.css" />
+    <link rel="icon" type="image/x-icon" href="../static/images/icons.png" />
+</head>
+<body>
+    <div class="prediction-wrapper">
+        <div class="prediction-box">
+            <h2 class="title">Hasil Prediksi</h2>
+            <p class="description">
+                Hasil persetujuan pinjaman dihasilkan menggunakan model pembelajaran mesin menggunakan algoritma <strong>XGBoost</strong>, yang mencapai akurasi sekitar <strong>85%</strong>. Model ini dilatih menggunakan data pinjaman publik.
+            </p>
+
+            <div class="result-box">
+                <p class="prediction">{{ prediction }}</p>
+            </div>
+
+            <div class="form-group center">
+                <a href="{{ url_for('home') }}" class="btn-back">← Kembali</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
